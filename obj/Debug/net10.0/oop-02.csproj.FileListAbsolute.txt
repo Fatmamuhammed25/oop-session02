@@ -1,0 +1,15 @@
+D:\ROUTE\oop-02\oop-02\bin\Debug\net10.0\oop-02.exe
+D:\ROUTE\oop-02\oop-02\bin\Debug\net10.0\oop-02.deps.json
+D:\ROUTE\oop-02\oop-02\bin\Debug\net10.0\oop-02.runtimeconfig.json
+D:\ROUTE\oop-02\oop-02\bin\Debug\net10.0\oop-02.dll
+D:\ROUTE\oop-02\oop-02\bin\Debug\net10.0\oop-02.pdb
+D:\ROUTE\oop-02\oop-02\obj\Debug\net10.0\oop-02.GeneratedMSBuildEditorConfig.editorconfig
+D:\ROUTE\oop-02\oop-02\obj\Debug\net10.0\oop-02.AssemblyInfoInputs.cache
+D:\ROUTE\oop-02\oop-02\obj\Debug\net10.0\oop-02.AssemblyInfo.cs
+D:\ROUTE\oop-02\oop-02\obj\Debug\net10.0\oop-02.csproj.CoreCompileInputs.cache
+D:\ROUTE\oop-02\oop-02\obj\Debug\net10.0\oop-02.dll
+D:\ROUTE\oop-02\oop-02\obj\Debug\net10.0\refint\oop-02.dll
+D:\ROUTE\oop-02\oop-02\obj\Debug\net10.0\oop-02.pdb
+D:\ROUTE\oop-02\oop-02\obj\Debug\net10.0\oop-02.genruntimeconfig.cache
+D:\ROUTE\oop-02\oop-02\obj\Debug\net10.0\ref\oop-02.dll
+D:\ROUTE\oop-02\oop-02\obj\Debug\net10.0\oop-02.csproj.Up2Date
